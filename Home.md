@@ -8,39 +8,25 @@
 ### 扩展组件
 - **FastHttpApi组件**
 
-  高性能`WebAPI`应用框架，有着`asp.net core webapi`一样的简便方式，但有其2倍的高效性能指标
-  
-  https://github.com/IKende/FastHttpApi
+  高性能`WebAPI`应用框架，有着`asp.net core webapi`一样的简便方式，但有其2倍的高效性能指标https://github.com/IKende/FastHttpApi
 
 - **Bumblebee网关组件**
 
   高性能的`WebAPI`网关组件，提供灵活的应用扩展机制，可以针对业务实际情况编写相关控制业务插件
-
   https://github.com/IKende/Bumblebee
 
 - **Redis组件**
 
- 基于异步驱动的`Redis`访问组件，支持读写分离，并默认支持json和protobuf不同存储格式
-
-  https://github.com/IKende/BeetleX.Redis
+  基于异步驱动的`Redis`访问组件，支持读写分离，并默认支持json和protobuf不同存储格式https://github.com/IKende/BeetleX.Redis
 
 - **XRPC组件**
 
-  基于接口的远程方法访问组件，基于连接复用机制，可以实现百成级别的远程方法调用
+  基于接口的远程方法访问组件，基于连接复用机制，可以实现百成级别的远程方法调用https://github.com/IKende/XRPC
 
-  https://github.com/IKende/XRPC
+- **Http Client**
 
-- **WebApiBenchmark工具**
+  Http和websocket客户端组件https://github.com/IKende/HttpClients
 
-  提供出色的`WebAPI`压力测试能力，可在一台普通PC上实现数十万的HTTP请求测试
-
-  https://github.com/IKende/WebApiBenchmark
-
-- **TCPBenchmarks工具**
-
-  提供出色的`TCP`通讯压力测试，可以模拟上百万连接进行一个通讯模拟测试
-
-  https://github.com/IKende/TCPBenchmarks
 
 ## 组件性能测试
 - 操作系统2008 2R
