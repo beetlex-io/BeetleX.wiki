@@ -40,7 +40,7 @@ void WriteShortUTF(string value);
 MemoryBlockCollection Allocate(int size)
 ```
 ## Read
-```
+``` csharp
 //读取一组Buffer并返回读取的长度
 int Read(byte[] buffer, int offset, int count);
 //读取一个byte
